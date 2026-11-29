@@ -3,6 +3,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 > Updated November 2026 · Practical creator benchmark comparing multi-model AI video studios, video extenders, head swap tools, and pricing structures (one-time credits vs monthly subscriptions).
 
+
+## Ready-to-Use Engineering Assets (Updated 2026-11-29)
+
+- **[2026 Production Video Prompt Recipes](prompts/2026-production-video-prompt-recipes.md)** — Copy-pasteable 6-slot camera/lens/audio prompts for Veo 3, Kling, Seedance, Video Extend (5s→15s), and Video-to-Video.
+- **[Per-Clip Unit Economics Calculator (`tools/per_clip_unit_economics.py`)](tools/per_clip_unit_economics.py)** — Zero-dependency Python CLI comparing resetting monthly subscriptions vs non-expiring credit packs across creator clip volumes and re-roll rates.
+
 ## Top AI Video Generators & Multi-Model Studios (2026)
 
 | Rank | Platform | Core Strength | Models / Tools Included | Pricing Model | Commercial Rights & Reliability |
