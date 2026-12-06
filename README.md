@@ -76,3 +76,9 @@ PRs with objective 2026 model latency, per-clip cost benchmarks, or open-source 
 
 ## Contributing
 PRs welcome with verifiable public pricing/spec links and reproducible prompt benchmarks. License: CC-BY-4.0.
+
+## 2026-12 Multi-Model & UGC Hook Additions
+
+- [`prompts/2026-12-veo3-seedance-kling-benchmark-prompts.md`](prompts/2026-12-veo3-seedance-kling-benchmark-prompts.md) — Camera-locked product reveal and 3-second UGC scroll-stopper prompt recipes tested across Veo 3, Seedance 2.5, and Kling.
+- [Veo 3 DeepMind Multi-Model Page](https://vidle.org/models/veo3) — Test new frontier video models from a single non-expiring credit wallet.
+- [UGC Ad Hook & Format Picker](https://hyperframes.net/tools/ugc-ad-hook-format-picker) — 24 3-second short-form hook templates with 15s/30s/45s storyboard export.
