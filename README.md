@@ -82,3 +82,8 @@ PRs welcome with verifiable public pricing/spec links and reproducible prompt be
 - [`prompts/2026-12-veo3-seedance-kling-benchmark-prompts.md`](prompts/2026-12-veo3-seedance-kling-benchmark-prompts.md) — Camera-locked product reveal and 3-second UGC scroll-stopper prompt recipes tested across Veo 3, Seedance 2.5, and Kling.
 - [Veo 3 DeepMind Multi-Model Page](https://vidle.org/models/veo3) — Test new frontier video models from a single non-expiring credit wallet.
 - [UGC Ad Hook & Format Picker](https://hyperframes.net/tools/ugc-ad-hook-format-picker) — 24 3-second short-form hook templates with 15s/30s/45s storyboard export.
+
+## 2026-12-14 Week-50 Multi-Model Unit Economics Guard
+
+- [`tools/2026-12-video-api-cost-guard.py`](tools/2026-12-video-api-cost-guard.py) — Standalone CLI to benchmark per-clip retry-adjusted cost and net margin across Veo 3, Kling, Seedance, and Wan before pricing video bundles.
+- [Vidle Multi-Model Video Studio](https://vidle.org/) — Switch across frontier video engines from one non-expiring workspace.
